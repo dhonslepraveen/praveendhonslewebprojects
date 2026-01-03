@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+<pre id="o"></pre>
+<script>
+function add(a,b){ return a+b; }
+
+var x=10; let y=20; const z=30;
+let t="Sum = "+add(2,3)+"\n\n";
+
+function scope(){
+  var x=1; let y=2; const z=3;
+  t+="Inside:\n"+x+" "+y+" "+z+"\n";
+}
+scope();
+
+t+="Outside:\n"+x+" "+y+" "+z;
+o.innerText=t;
+</script>
+</body>
+</html>

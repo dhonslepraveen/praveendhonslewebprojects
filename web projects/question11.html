@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mini Calculator</title>
+  <style>
+    body{font-family:Arial;display:flex;justify-content:center;align-items:center;height:100vh;background:#eee}
+    .box{background:#fff;padding:15px;width:250px;text-align:center;border-radius:6px}
+    input,button{width:100%;margin:4px 0;padding:6px}
+    #r{font-weight:bold;margin-top:6px}
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h3>Calculator</h3>
+    <input id="a" type="number" placeholder="First number">
+    <input id="b" type="number" placeholder="Second number">
+    <button onclick="calc('+')">+</button>
+    <button onclick="calc('-')">-</button>
+    <button onclick="calc('*')">×</button>
+    <button onclick="calc('/')">÷</button>
+    <div id="r">Result:</div>
+  </div>
+
+<script>
+function calc(op){
+  let x=+a.value,y=+b.value,res;
+  if(op=='/'&&y==0) res='Cannot divide by zero';
+  else res=eval(x+op+y);
+  r.innerText='Result: '+res;
+}
+</script>
+</body>
+</html>

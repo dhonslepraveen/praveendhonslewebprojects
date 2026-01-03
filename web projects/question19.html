@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+<canvas id="c" width="300" height="200" style="border:1px solid"></canvas>
+
+<script>
+let ctx = c.getContext("2d");
+
+// Rectangle
+ctx.fillStyle = "blue";
+ctx.fillRect(20,20,80,60);
+
+// Circle
+ctx.beginPath();
+ctx.arc(160,50,30,0,2*Math.PI);
+ctx.fillStyle = "red";
+ctx.fill();
+
+// Line
+ctx.moveTo(20,120);
+ctx.lineTo(200,120);
+ctx.strokeStyle = "green";
+ctx.stroke();
+</script>
+</body>
+</html>

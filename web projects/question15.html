@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h3 id="t">Original Text</h3>
+<p class="msg">Hello</p>
+<button onclick="change()">Click</button>
+
+<script>
+function change(){
+  document.getElementById("t").innerHTML = "Changed by getElementById";
+  document.querySelector(".msg").innerHTML = "Changed by querySelector";
+}
+</script>
+</body>
+</html>

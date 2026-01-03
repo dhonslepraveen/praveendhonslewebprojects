@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.hide{display:none;}
+.red{color:red;font-weight:bold;}
+</style>
+</head>
+
+<body>
+<p id="box" class="red">Hello World</p>
+<button onclick="toggle()">Toggle</button>
+
+<script>
+function toggle(){
+  let e = document.getElementById("box");
+  e.classList.toggle("hide");
+  e.classList.toggle("red");
+}
+</script>
+</body>
+</html>

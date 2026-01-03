@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+<pre id="out"></pre>
+
+<script>
+let n=3, o="";
+if(n>0) o+="Positive\n";
+else if(n<0) o+="Negative\n";
+else o+="Zero\n";
+
+for(let i=1;i<=3;i++) o+="For: "+i+"\n";
+
+let j=1;
+while(j<=3){ o+="While: "+j+"\n"; j++; }
+
+let k=1;
+do{ o+="DoWhile: "+k+"\n"; k++; }while(k<=3);
+
+out.innerText=o;
+</script>
+</body>
+</html>

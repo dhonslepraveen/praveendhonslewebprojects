@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+<button id="btn">Click Me</button>
+<p id="msg"></p>
+
+<script>
+let b = document.getElementById("btn");
+let m = document.getElementById("msg");
+
+function clickMsg(){
+  m.innerHTML = "Button Clicked";
+}
+
+b.addEventListener("click", clickMsg);
+
+document.addEventListener("keydown", function(e){
+  m.innerHTML = "Key Pressed: " + e.key;
+});
+
+setTimeout(()=>{
+  b.removeEventListener("click", clickMsg);
+  m.innerHTML = "Click event removed";
+}, 5000);
+</script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<body>
+<ul id="list">
+  <li>Item 1</li>
+</ul>
+
+<button onclick="add()">Add</button>
+<button onclick="del()">Remove</button>
+<button onclick="edit()">Modify</button>
+
+<script>
+function add(){
+  let li = document.createElement("li");
+  li.innerHTML = "New Item";
+  list.append(li);
+}
+
+function del(){
+  if(list.lastElementChild)
+    list.removeChild(list.lastElementChild);
+}
+
+function edit(){
+  if(list.firstElementChild)
+    list.firstElementChild.innerHTML = "Modified Item";
+}
+</script>
+</body>
+</html>

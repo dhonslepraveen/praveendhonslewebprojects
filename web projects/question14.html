@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<body>
+<form onsubmit="return checkForm()">
+  Name: <input id="n" oninput="checkName()"><br><br>
+  Age: <input id="a" type="number"><br><br>
+  <input type="submit">
+</form>
+
+<script>
+function checkName(){
+  if(n.value.length<3)
+    alert("Name must have at least 3 characters");
+}
+
+function checkForm(){
+  if(n.value=="" || a.value==""){
+    alert("All fields are required");
+    return false;
+  }
+  if(a.value<18){
+    alert("Age must be 18 or above");
+    return false;
+  }
+  alert("Form submitted successfully");
+  return true;
+}
+</script>
+</body>
+</html>
